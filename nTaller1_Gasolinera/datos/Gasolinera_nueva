@@ -1,0 +1,13 @@
+tipo:Alinol:30000:100000.0
+tipo:octaina:20000:200000.0
+tipo:Corriente pro max:1000:1.0E7
+tipo:LSDiesel:15000:200000.0
+surtidor:Joshua:Alinol:0.0:octaina:0.0:Corriente pro max:0.0:LSDiesel:0.0
+surtidor:Rayo McQueen:Alinol:0.0:octaina:0.0:Corriente pro max:0.0:LSDiesel:0.0
+surtidor:Juanpis Gonzales:Alinol:0.0:octaina:0.0:Corriente pro max:0.0:LSDiesel:0.0
+surtidor:Doc Hudson:Alinol:0.0:octaina:0.0:Corriente pro max:0.0:LSDiesel:0.0
+empleado:Juanpis Gonzales:0
+empleado:Ruben:0
+empleado:Doc Hudson:0
+empleado:Rayo McQueen:0
+empleado:Joshua:0
